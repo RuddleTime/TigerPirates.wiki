@@ -19,4 +19,4 @@
     * Scala & Spark: https://www.coursera.org/learn/scala-spark-big-data
 
 ### Hive
-* Hive and HiveSQL
+* Hive and HiveQL
