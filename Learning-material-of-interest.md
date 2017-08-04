@@ -17,3 +17,6 @@
 * Coursera
     * https://www.coursera.org/specializations/scala
     * Scala & Spark: https://www.coursera.org/learn/scala-spark-big-data
+
+### Hive
+* Hive and HiveSQL
