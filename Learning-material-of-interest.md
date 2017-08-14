@@ -6,6 +6,7 @@
     * https://www.coursera.org/learn/hadoop
 
 ### Spark
+Steps for installing: http://media.sundog-soft.com/spark-python-install.pdf
 * Udemy
     * https://www.udemy.com/taming-big-data-with-apache-spark-hands-on/
 * O'Reilly book
